@@ -1,0 +1,51 @@
+# Environments & Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets & Credentials
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Large Data, Captures & Model Artifacts
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+*.pcap
+*.pcapng
+*.parquet
+*.csv
+*.zip
+*.tar.gz
+*.7z
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Experiment Tracking & Logs
+mlruns/
+wandb/
+logs/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,17 @@
+# Populated and finalized after S2 EDA (shortcut audit & redundancy analysis).
+# Identifiers are strictly keys (never model inputs).
+identifiers:
+  - IPV4_SRC_ADDR
+  - IPV4_DST_ADDR
+  - FLOW_START_MILLISECONDS
+  - FLOW_END_MILLISECONDS
+
+# Populated after §4.5 single-feature leakage audit
+banned: []
+
+# Suspicious features to ablate in S4/S5 (e.g. MIN_TTL, MAX_TTL, L4_SRC_PORT, L4_DST_PORT)
+ablate:
+  - MIN_TTL
+  - MAX_TTL
+  - L4_SRC_PORT
+  - L4_DST_PORT

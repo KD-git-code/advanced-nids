@@ -1,0 +1,14 @@
+# Unified attack taxonomy across NF-v2/v3 datasets (finalized in S2 EDA §4.2).
+families:
+  - Benign
+  - DoS
+  - DDoS
+  - Recon
+  - BruteForce
+  - Web
+  - Botnet
+  - Infiltration
+  - Other
+
+# Dataset-specific raw label -> unified family mappings (to be verified in S2)
+mappings: {}
